@@ -37,4 +37,4 @@ systemctl enable viewloop.service
 ###View client script
 Add viewclient.desktop to /etc/xdg/autostart
 
-Modify parameters for 'Exec' to match your environment (--serverURL, --fullscreen, etc.)
+Modify parameters for 'Exec' to match your environment (--serverURL, --fullscreen, etc.).  Add "sleep 5 && vmware-view" to delay autolaunch by 5 seconds (required for network adapters that take time to connect).
