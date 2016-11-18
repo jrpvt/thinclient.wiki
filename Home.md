@@ -25,11 +25,11 @@ Add loop.sh to / or a preferred subdirectory
 
 chmod +x loop.sh
 ###Loop service
-Add vmware-view.service to /usr/lib/systemd/system
+Add viewloop.service to /etc/systemd/system
 
 Enable the service (must be in standard user mode)
-systemctl enable vmware-view.service
+systemctl enable viewloop.service
 ###View client script
-Add viewclient.desktop to /etc/xdg/autostart
+Add viewclient.desktop to /home/username/.config/autostart
 
 Modify parameters for 'Exec' to match your environment (--serverURL, --fullscreen, etc.).  Add "sleep 5 && vmware-view" to delay autolaunch by 5 seconds (required for network adapters that take time to connect).
