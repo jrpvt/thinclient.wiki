@@ -4,27 +4,21 @@
 
 [VMware Horizon Client for 64-bit Linux (4.2.0)](https://my.vmware.com/web/vmware/details?downloadGroup=CART16Q3_LIN64_420&productId=578&rPId=12830)
 ##Dependencies
-apt-get update -y
+yum update -y
 
 gstreamer-plugins-base-devel.i686
 
 gstreamer-plugins-base-devel.x86_64
 
-gstreamer-plugins-base
-
-libgudev1
-
-libudev
-
-libgstapp
-
 libpng12-devel.x86_64
+
+libgudev-devel.x86_64
 
 libXScrnSaver
 
 python
 
-ln -s /usr/lib64/libgudev-1.0.so.0 /usr/lib64/lubudev.so.0
+ln -s /usr/lib64/libgudev-1.0.so.0 /usr/lib64/libudev.so.0
 ##Script setup
 ###Loop script
 Add loop.sh to / or a preferred subdirectory
