@@ -25,9 +25,10 @@ Add loop.sh to / or a preferred subdirectory
 
 chmod +x loop.sh
 ###Loop service
-Add viewloop.service to /usr/lib/systemd/system
+Add vmware-view.service to /usr/lib/systemd/system
 
-systemctl enable viewloop.service
+Enable the service (must be in standard user mode)
+systemctl enable vmware-view.service
 ###View client script
 Add viewclient.desktop to /etc/xdg/autostart
 
