@@ -28,6 +28,7 @@ chmod +x loop.sh
 Add viewloop.service to /etc/systemd/system
 
 Enable the service (must be in standard user mode)
+
 systemctl enable viewloop.service
 ###View client script
 Add viewclient.desktop to /home/username/.config/autostart
