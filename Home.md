@@ -2,7 +2,9 @@
 ##Requirements
 [Fedora Workstation x64 (Fedora 24) ISO](https://download.fedoraproject.org/pub/fedora/linux/releases/24/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-24-1.2.iso)
 
-[VMware Horizon Client for 64-bit Linux (4.2.0)](https://my.vmware.com/web/vmware/details?downloadGroup=CART16Q3_LIN64_420&productId=578&rPId=12830)
+[VMware Horizon Client for 64-bit Linux (4.3.0)](https://my.vmware.com/web/vmware/details?downloadGroup=CART16Q4_LIN64_430&productId=578&rPId=14006)
+##Update on Dependencies
+[Follow instructions here for the updated 4.3 client](https://ashbyte.com/ashbyte/wiki/Fedora25/VMwareHorizon)
 ##Dependencies
 yum update -y
 
